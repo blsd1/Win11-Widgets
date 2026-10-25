@@ -1,0 +1,11 @@
+/dist/
+*.rmskin
+*.tmp
+*.log
+/win 11 source pack/
+/.codex/
+/.agents/
+/.vs/
+.DS_Store
+Thumbs.db
+Desktop.ini
