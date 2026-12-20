@@ -1,0 +1,8 @@
+* text=auto
+*.png binary
+*.jpg binary
+*.bmp binary
+*.exe binary
+*.dll binary
+*.rmskin binary
+*.zip binary

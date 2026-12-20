@@ -27,8 +27,8 @@ adds GPU monitoring and automatic detection of extra drives.
 
 ## Installation
 
-1. Install [Rainmeter](https://www.rainmeter.net) 4.5 or newer.
-2. Download `Win11 Widgets 1.1.0.rmskin` from [Releases](../../releases) and double-click it.
+1. Install [Rainmeter](https://www.rainmeter.net) 5.0 or newer.
+2. Download `Win11 Widgets 1.1.6.rmskin` from [Releases](../../releases) and double-click it.
 3. Click **Install**, then right-click the Rainmeter tray icon → **Skins** → **Win11 Widgets**
    and load the widgets you want.
 
@@ -39,7 +39,7 @@ Right-click the weather widget to set your location or switch between °C and °
 
 - Windows 10 or 11 (Windows 11 recommended; the Segoe UI Variable and Segoe Fluent Icons
   fonts come with it)
-- Rainmeter 4.5+
+- Rainmeter 5.0+
 
 ## What's new compared to Win10 Widgets
 

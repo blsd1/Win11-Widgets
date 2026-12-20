@@ -18,6 +18,29 @@ exist without Win10 Widgets.
 
 ## Changelog
 
+### 1.1.6: Weather fixes (2026-12-20)
+
+#### Fixed
+
+- **Weather:** the degree sign is back on the current temperature, Feels Like and
+  the 5-day forecast. It was lost in the previous release and is now written as
+  `[\xB0]`, so a file-encoding change can't remove it again.
+- **Weather:** Feels Like shows the apparent temperature instead of repeating the
+  actual temperature.
+- **Weather:** temperatures just below zero show `0°` instead of `-0°`.
+- **Weather:** added space between the large temperature and its unit.
+- **Layout switcher:** fixed a misspelled `DynamicVariables` option on the layout
+  number.
+- **Default settings:** the previous release shipped with a preset weather location,
+  the Blur background and Layout 1 selected. New installs now start with automatic
+  location, the Normal background and automatic layout.
+
+#### Updating
+
+- Requires Rainmeter 5.0 or later.
+- Installing over an older version resets widget settings. Right-click Weather to set
+  your location again, and any widget to choose its background style.
+
 ### 1.1.0: first Win11 Widgets release (changes from Win10 Widgets 1.0.0)
 
 #### Fixed
